@@ -1,0 +1,25 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# Images and downloaded datasets are not stored in source control
+raw/*
+!raw/.gitkeep
+data/train/*
+!data/train/.gitkeep
+data/test/*
+!data/test/.gitkeep
+# Kaggle / local generated artifacts
+outputs/*
+!outputs/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+# large archives and temporary files
+*.zip
+*.7z
+*.tar.gz
+.DS_Store
+Thumbs.db
