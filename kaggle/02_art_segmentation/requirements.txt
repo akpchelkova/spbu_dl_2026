@@ -1,0 +1,11 @@
+# При обучении в Kaggle выбирайте GPU T4; PyTorch обычно предустановлен.
+# Проверенные исходные ноутбуки используют:
+segmentation-models-pytorch==0.5.0
+numpy
+pandas
+opencv-python-headless
+Pillow
+scikit-learn
+matplotlib
+tqdm
+nbformat

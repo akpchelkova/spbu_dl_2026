@@ -1,0 +1,83 @@
+{
+  "purpose": "rescue inference only, no retraining",
+  "scored_classes": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+  ],
+  "test_images": 718,
+  "rows": 8616,
+  "mode": "hybrid_75",
+  "weights": {
+    "old_unet": 0.0625,
+    "old_deeplab": 0.1875,
+    "new_unet": 0.1875,
+    "new_deeplab": 0.5625
+  },
+  "checkpoint_sources": {
+    "old_unet": "/kaggle/input/notebooks/beelike/art-segmentation-v2/checkpoints/unet_resnet34.pt",
+    "old_deeplab": "/kaggle/input/notebooks/beelike/art-segmentation-v2/checkpoints/deeplab_resnet50.pt",
+    "new_unet": "/kaggle/input/notebooks/beelike/art-segmentation-v3/v2_checkpoints/unet_512.pt",
+    "new_deeplab": "/kaggle/input/notebooks/beelike/art-segmentation-v3/v2_checkpoints/deeplab_512.pt"
+  },
+  "calibration_source": "/kaggle/input/notebooks/beelike/art-segmentation-v3/v2_best_calibration.json",
+  "calibration_parameters": {
+    "3": {
+      "threshold": 0.550000011920929,
+      "min_area": 0.014999999664723873
+    },
+    "4": {
+      "threshold": 0.699999988079071,
+      "min_area": 0.007499999832361937
+    },
+    "5": {
+      "threshold": 0.44999998807907104,
+      "min_area": 0.029999999329447746
+    },
+    "8": {
+      "threshold": 0.65,
+      "min_area": 0.02
+    },
+    "9": {
+      "threshold": 0.550000011920929,
+      "min_area": 0.029999999329447746
+    },
+    "10": {
+      "threshold": 0.6499999761581421,
+      "min_area": 0.014999999664723873
+    },
+    "12": {
+      "threshold": 0.699999988079071,
+      "min_area": 0.029999999329447746
+    },
+    "13": {
+      "threshold": 0.699999988079071,
+      "min_area": 0.003000000026077032
+    },
+    "15": {
+      "threshold": 0.30000001192092896,
+      "min_area": 0.0010000000474974513
+    },
+    "16": {
+      "threshold": 0.699999988079071,
+      "min_area": 0.029999999329447746
+    },
+    "17": {
+      "threshold": 0.699999988079071,
+      "min_area": 0.014999999664723873
+    }
+  },
+  "uses_train_images_for_training_in_this_notebook": false,
+  "uses_test_labels": false,
+  "baseline_public_dice": 0.88402,
+  "disclosure": "Notebook authored with AI assistance; weights are from prior GPU/TPU notebooks. No test annotation used."
+}

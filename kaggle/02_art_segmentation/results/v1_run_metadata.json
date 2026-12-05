@@ -1,0 +1,55 @@
+{
+  "competition": "Art segmentation (dirty train)",
+  "train_images_total": 5677,
+  "test_images": 718,
+  "training_split": 4825,
+  "validation_split": 852,
+  "scored_classes": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+  ],
+  "trainable_classes": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17
+  ],
+  "missing_train_class": 11,
+  "architectures": [
+    {
+      "name": "unet_resnet34.pt",
+      "size_bytes": 97927611
+    },
+    {
+      "name": "deeplab_resnet50.pt",
+      "size_bytes": 107085266
+    }
+  ],
+  "pretrained_encoder": true,
+  "trained_from_scratch": false,
+  "validation_macro_dice_approx": 0.9014687666266729,
+  "ensemble_unet_weight": 0.25,
+  "tta_horizontal_flip": true,
+  "test_labels_used_for_training": false,
+  "manual_test_labeling": false,
+  "submission_rows": 8616,
+  "unet_checkpoint_reused_from_previous_run": true,
+  "unet_checkpoint_reuse_source": "/kaggle/input/notebooks/beelike/art-segmentation-v1/checkpoints/unet_resnet34.pt"
+}

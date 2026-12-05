@@ -1,0 +1,21 @@
+# private/local data and models
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.venv/
+**/.env
+**/.env.*
+**/data/train/
+**/data/test/
+**/raw/*
+!**/raw/.gitkeep
+**/checkpoints/*.pt
+**/checkpoints/**/*.pt
+**/checkpoints/*.pth
+**/checkpoints/**/*.pth
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.ckpt
+*.safetensors
+# Keep CSV reports, notebooks, README and figures tracked.
