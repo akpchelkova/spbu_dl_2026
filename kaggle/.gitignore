@@ -1,21 +1,29 @@
-# private/local data and models
-**/__pycache__/
-**/.ipynb_checkpoints/
-**/.venv/
-**/.env
-**/.env.*
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Datasets / checkpoints / large artifacts
 **/data/train/
 **/data/test/
-**/raw/*
-!**/raw/.gitkeep
-**/checkpoints/*.pt
-**/checkpoints/**/*.pt
-**/checkpoints/*.pth
-**/checkpoints/**/*.pth
+**/raw/
+**/outputs/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
 *.zip
 *.7z
 *.tar
 *.tar.gz
-*.ckpt
-*.safetensors
-# Keep CSV reports, notebooks, README and figures tracked.

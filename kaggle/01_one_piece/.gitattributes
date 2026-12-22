@@ -1,3 +1,0 @@
-# Optional Git LFS: manually force-add checkpoints if you want them in GitHub LFS.
-checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
-checkpoints/*.pth filter=lfs diff=lfs merge=lfs -text
